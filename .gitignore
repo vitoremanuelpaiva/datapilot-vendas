@@ -1,0 +1,17 @@
+# Variáveis de ambiente e chaves de API (NUNCA subir pro GitHub)
+.env
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações locais de IDE / sistema
+.vscode/
+.DS_Store
+Thumbs.db
